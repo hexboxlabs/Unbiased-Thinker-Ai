@@ -1,0 +1,7 @@
+{
+  "name": "Thinker AI: The Unbiased Judge",
+  "description": "An AI-powered application that acts as an unbiased judge. In 'One Person Mode', it analyzes user-provided options to find the most objective solution. In 'Two Person Mode', it hears both sides of a dispute and provides a fair verdict, suggesting compromises and citing philosophical wisdom.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
